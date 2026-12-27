@@ -1,0 +1,9 @@
+*.dex
+*.so
+*.jks
+*.keystore
+*.apk
+*.idsig
+out/
+local.properties
+.env*
