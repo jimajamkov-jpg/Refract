@@ -1,9 +1,10 @@
+out/
+*.apk
 *.dex
 *.so
 *.jks
 *.keystore
-*.apk
-*.idsig
-out/
 local.properties
+assets/city.geo
+*.idsig
 .env*

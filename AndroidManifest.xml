@@ -1,8 +1,11 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.refract.vpn" android:versionCode="21" android:versionName="0.20.1-alpha">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.refract.vpn" android:versionCode="28" android:versionName="1.0">
 <uses-permission android:name="android.permission.INTERNET"/>
 <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/><uses-permission android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED"/><uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/><queries><intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent></queries>
 <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="37"/>
 <application android:extractNativeLibs="true" android:allowBackup="false" android:icon="@drawable/prism" android:label="Refract" android:theme="@android:style/Theme.Material.NoActionBar">
+<service android:name=".Smart" android:exported="true" android:label="Refract Smart Connect" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"><intent-filter><action android:name="android.accessibilityservice.AccessibilityService"/></intent-filter><meta-data android:name="android.accessibilityservice" android:resource="@xml/smart"/></service>
+<receiver android:name=".Controls" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget"/></receiver>
 <service android:name=".Tunnel" android:permission="android.permission.BIND_VPN_SERVICE" android:foregroundServiceType="systemExempted" android:exported="true"><intent-filter><action android:name="android.net.VpnService"/></intent-filter><meta-data android:name="android.net.VpnService.SUPPORTS_ALWAYS_ON" android:value="false"/></service>
 <service android:name=".RefractTile" android:exported="true" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" android:label="Refract" android:icon="@drawable/qs_refract">
 <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE"/></intent-filter>

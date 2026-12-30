@@ -1,6 +1,8 @@
-# Refract · 0.20.1 Alpha
+# Refract · 1.0 · сборка 28
 
 VPN-клиент для Android 13+ (arm64-v8a) с интерфейсом Liquid Glass, несколькими подписками и анимированными обоями.
+
+В «Оформлении» можно переключать Liquid Glass и Material 3. Refract Map показывает примерные координаты серверов по IP. Источники и лицензии карт указаны в [описании данных](assets/map-credits.txt).
 
 ## Сборка
 
@@ -21,3 +23,10 @@ VPN-клиент для Android 13+ (arm64-v8a) с интерфейсом Liquid
 Оригинальный код Refract распространяется на условиях [GNU General Public License версии 3](LICENSE) (SPDX `GPL-3.0-only`). Программа предоставляется без каких-либо гарантий в пределах, допускаемых законом.
 
 Сторонние компоненты сохраняют свои лицензии, включая [Apache 2.0 для Backdrop](assets/LICENSE) и [SIL OFL для Inter](assets/OFL.txt). Эта лицензия Refract не распространяется на внешние бинарные зависимости из Chumpy.
+
+
+## База городов
+
+Перед упаковкой APK скрипт build.sh объединяет части из geo/ и проверяет SHA-256 утилитой sha256sum. Данные DB-IP City Lite распространяются по CC BY 4.0. Подробности в assets/map-credits.txt.
+
+Для чтения QR-кодов используется [ZXing Core 3.5.3](https://github.com/zxing/zxing) под [Apache License 2.0](assets/LICENSE).

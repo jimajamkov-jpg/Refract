@@ -1,0 +1,4 @@
+IP Geolocation by DB-IP (https://db-ip.com/). DB-IP City Lite 2026-12, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Source: https://download.db-ip.com/free/dbip-city-lite-2026-12.csv.gz
+Repacked into a compressed offline IP index with selected fields and merged adjacent ranges. See geo_pack.py.
+Natural Earth 1:50m Admin 0 Countries, public domain. Map boundaries and labels are illustrative. Source: https://www.naturalearthdata.com/

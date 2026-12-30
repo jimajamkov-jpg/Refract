@@ -3,8 +3,9 @@ import org.json.*;
 
 final class TileProfile {
     static final String[] DNS={"1.1.1.1","9.9.9.9","8.8.8.8"};
-    final String link,name;
-    TileProfile(String link,String name){this.link=link;this.name=name;}
+    final String link,name,group;
+    TileProfile(String link,String name){this(link,name,"");}
+    TileProfile(String link,String name,String group){this.link=link;this.name=name;this.group=group;}
     static TileProfile read(String raw)throws Exception{
         if(raw==null||raw.isEmpty())return null;
         JSONObject data=new JSONObject(raw);
